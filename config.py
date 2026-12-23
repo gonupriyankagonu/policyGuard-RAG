@@ -23,7 +23,7 @@ METADATA_FILE = FAISS_INDEX_DIR / "index_manifest.json"
 
 
 DEFAULT_GEMINI_MODELS: List[str] = [
-    "gemini-2.0-flash",
+    "gemini-3.8-flash",
     "gemini-2.5-flash",
     "gemini-2.5-pro",
 ]
